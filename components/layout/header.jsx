@@ -1,16 +1,8 @@
 import React from "react";
 import { NavLink } from "react-router-dom";
 import MobileNav from "./mobileNav";
+import { links, authlinks } from "./navlist";
 
-const links = [
-  { path: "/", title: "Home" },
-  { path: "/about", title: "About us" },
-  { path: "/contact", title: "Contact" },
-];
-const authlinks = [
-  { path: "/login", title: "Login" },
-  { path: "/signup", title: "Sign up" },
-];
 export default function Header() {
   return (
     <header className='flex justify-between items-center py-4 px-8 shadow-gray-800 shadow-md'>
