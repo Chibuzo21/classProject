@@ -7,6 +7,7 @@ import Layout from "../components/layout";
 import Login from "./pages/Login";
 import SignUp from "./pages/SignUp";
 import NotFound from "./pages/NotFound";
+import Products from "./pages/Products";
 
 function App() {
   const navList = [
@@ -18,6 +19,10 @@ function App() {
     {
       path: "/contact",
       element: <Contact />,
+    },
+    {
+      path: "/products",
+      element: <Products />,
     },
   ];
   const authRoutes = [
